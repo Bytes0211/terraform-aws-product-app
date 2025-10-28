@@ -1,0 +1,28 @@
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+*.tfvars
+!terraform.tfvars.example
+
+# Lambda deployment package
+lambda/function.zip
+
+# Spring Boot build artifacts
+spring-boot/target/
+spring-boot/.mvn/
+spring-boot/mvnw
+spring-boot/mvnw.cmd
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
